@@ -37,9 +37,6 @@ You can click the Preview link to take a look at your changes.
 - JavaScript
 - TypeScript
 - Python
-- C
-- C++
-- Java
 - HTML5
 - CSS3
 
@@ -52,9 +49,7 @@ You can click the Preview link to take a look at your changes.
 ### 🖥️ Backend / APIs
 - Node.js
 - REST APIs
-- Supabase
-- Supabase REST API
-- Supabase Edge Functions
+
 
 ### 🗄️ Database & Storage
 - PostgreSQL
@@ -109,10 +104,7 @@ You can click the Preview link to take a look at your changes.
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
